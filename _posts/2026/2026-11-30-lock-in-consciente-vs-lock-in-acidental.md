@@ -1,6 +1,6 @@
 ---
 title: "Lock-in Consciente vs. Lock-in Acidental: Como Gerenciar Acoplamento, Custos de Saída e Reversibilidade"
-date: 2026-11-30 07:20:00 -0300
+date: 2026-11-30 06:20:00 -0300
 categories: [Architecture]
 tags: [arquitetura, lock-in, trade-offs, exit-strategy, cloud-native]
 ping: true
