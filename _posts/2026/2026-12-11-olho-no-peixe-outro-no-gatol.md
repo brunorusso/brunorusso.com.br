@@ -9,7 +9,7 @@ mermaid: true
 image: 
     path: https://www.brunorusso.com.br/assets/2026/olho-no-peixe-olho-no-gato.jpeg
     alt: "Ilustração editorial corporativa em estilo contemporâneo, retratando o equilíbrio entre entrega e percepção de cenário. Uma profissional de terno azul-escuro e camisa branca está sentada a uma mesa de escritório de madeira, escrevendo em relatórios ao lado de um notebook aberto com gráficos de desempenho. Logo à frente, sobre a mesa, há um aquário de vidro redondo com um peixe dourado nadando (simbolizando a execução técnica). Em segundo plano, no alto de uma estante divisória de vidro do escritório, um gato malhado está empoleirado de forma atenta, observando o ambiente (simbolizando a visão de cenário). A profissional trabalha nos documentos, mas vira o rosto em um olhar vigilante e estratégico em direção ao gato, ilustrando o conceito de dualidade de atenção: um olho no trabalho e outro no ambiente organizacional. Ambiente moderno com plantas, divisórias de vidro e tons quentes de terracota, madeira e azul."
-	---
+---
 	
 No Brasil, costumamos dizer que é preciso ficar com "um olho no peixe e outro no gato". Essa expressão popular traduz perfeitamente a necessidade de **equilibrar a entrega técnica/operacional** (o peixe) com a **leitura de cenário e política organizacional** (o gato).
 
