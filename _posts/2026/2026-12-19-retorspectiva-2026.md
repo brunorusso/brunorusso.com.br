@@ -26,7 +26,7 @@ Textos focados em maturidade técnica, avaliação de tecnologias e os bastidore
 
 * [Lock-in Consciente vs. Lock-in Acidental: Como Gerenciar Acoplamento, Custos de Saída e Reversibilidade](https://brunorusso.com.br/posts/lock-in-consciente-vs-lock-in-acidental/) — Uma reflexão sobre como o risco real não está em escolher um fornecedor, mas em não saber como sair se for preciso.
 * [Beyond Cold Data: How to Evaluate Technologies Without Falling into the PoC Trap](https://brunorusso.com.br/posts/Beyond-Cold-Data-How-to-Evaluate-Technologies-Without-Falling-into-the-PoC-Trap/) — Por que provas de conceito isoladas raramente mostram o custo real de operação e adoção de uma tecnologia.
-* [Um olho no peixe outro no gato](https://brunorusso.com.br/posts/olho-no-peixe-outro-no-gatol/) — *(adicione aqui uma frase rápida com a ideia central do post)*.
+* [Um olho no peixe outro no gato](https://brunorusso.com.br/posts/olho-no-peixe-outro-no-gatol/) — Importância de estar sempre atento ao seu redor.
 
 ## Infraestrutura Moderna e Virtualização
 Acompanhando a evolução do KubeVirt e a convergência entre cargas de trabalho legadas e o ecossistema cloud-native.
